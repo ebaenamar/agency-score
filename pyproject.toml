@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "agency-score"
+version = "0.1.0"
+description = "Measure whether an AI learning tool builds student agency: five research-based scores and a simple average."
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.9"
+authors = [{ name = "Eduardo Baena" }]
+
+[project.scripts]
+agency-score = "agency_score.cli:main"
+
+[tool.setuptools]
+packages = ["agency_score"]
